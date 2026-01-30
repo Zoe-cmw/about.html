@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="zh-TW>
+<head>
+<meta charset="uft-8">
+<title>Meet Our Team</title>
+<link rel="stylesheet" href-"style.css">
+</head>
+<body>
+<! - - Nevigation - ->
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="services.html">Services</a>
+<a href="STAPprogram.html">STAP Program</a>
+<a href="Contact.html">Contact</a>
+</nav>
+
+<h1>About</h1>
+<p>
+<head>
+<meta charset="utf-8">
+<title>Meet The Founder</title>
+Dr. Lu bings a unique dual-perspective to mental health, combining advanced clinical nursing with deep psychotherapeutic expertise.
+</p>
+</body>
+</html>
